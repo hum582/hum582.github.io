@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4efdf;
+  color: #302b28;
+  font-family: "Courier New", monospace;
+}
+
+.instrument {
+  width: 100%;
+  padding: 35px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* cloud */
+.cloud {
+  width: 260px;
+  height: 90px;
+  background-color: #365363;
+  border-radius: 100% 100% 0 0 / 200% 200% 0 0;
+}
+
+/* rain */
+.rain {
+  width: 260px;
+  height: 280px;
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.rain span {
+  width: 1px;
+  height: 260px;
+  flex-shrink: 0;
+  background-color: #302b28;
+  transform-origin: top center;
+  animation: gentle-rain 2.5s ease-in-out infinite alternate;
+}
+
+
+/* A */
+.drizzle .extra {
+  display: none;
+}
+
+/* S */
+.heavy .rain span {
+  animation-name: heavy-rain;
+  animation-duration: 0.45s;
+}
+
+/* D */
+.wind .rain span {
+  animation-name: blowing-wind;
+  animation-duration: 1.4s;
+}
+
+/* F  */
+.lightning .cloud {
+  animation: flash 0.6s ease-out;
+}
+
+
+.lightning .rain span {
+  animation-name: heavy-rain;
+  animation-duration: 0.25s;
+}
+
+.key-display {
+  margin: 30px 0 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+.instructions {
+  max-width: 100%;
+  margin: 30px 0 0;
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: center;
+  opacity: 0.8;
+}
+
+@keyframes gentle-rain {
+  from {
+    transform: rotate(-1deg) translateY(0);
+  }
+
+  to {
+    transform: rotate(1deg) translateY(5px);
+  }
+}
+
+@keyframes heavy-rain {
+  from {
+    transform: translateY(-6px);
+  }
+
+  to {
+    transform: translateY(10px);
+  }
+}
+
+@keyframes blowing-wind {
+  from {
+    transform: rotate(-8deg);
+  }
+
+  to {
+    transform: rotate(-18deg);
+  }
+}
+
+@keyframes flash {
+  from {
+    background-color: #d3dbdc;
+  }
+
+  to {
+    background-color: #365363;
+  }
+}

@@ -1,0 +1,21 @@
+body {
+        background-color: #5d25a5;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+.sound-button {
+        border: 5px solid;
+        background-color:yellow;
+        color: #ff51fb;
+        font-size: 36px;
+        padding: 20px;
+}
+
+.sound-button:hover{
+        background-color: #9d0000;
+        cursor: pointer;
+}
+
