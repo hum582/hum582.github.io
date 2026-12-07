@@ -6,24 +6,29 @@
 	<title>Build your Sandwich</title>	
   <link rel="stylesheet" href="main.css">
 </head>
-<body>
 
-<header>
+<body>
+    <a class="back" href="../../index.html">← Back to Home</a>
+
+    <header>
+        <a class="back" href="../../index.html">← Back to Home</a>
+
         <p>PERSONAL RECIPE</p>
 
         <h1>BUILD YOUR<br>SANDWICH</h1>
 
-        <p>Answer four questions and discover your sandwich.</p>
+        <p>What does your day taste like?<br>
+        Answer four questions to discover a sandwich that matches your moment.</p>
     </header>
-
 
     <!-- QUESTION 1 -->
 
     <section class="question">
 
-        <p>01 / 04</p>
+        <p class="number">01 / 04</p>
 
         <h2>WHAT TIME IS IT?</h2>
+        <p class="description">A filling for the rhythm of your day.</p>
 
         <div class="choices">
 
@@ -43,14 +48,14 @@
 
     </section>
 
-
     <!-- QUESTION 2 -->
 
     <section class="question">
 
-        <p>02 / 04</p>
+        <p class="number">02 / 04</p>
 
         <h2>WHERE ARE YOU?</h2>
+        <p class="description">A sauce inspired by your surroundings.</p>
 
         <div class="choices">
 
@@ -70,14 +75,14 @@
 
     </section>
 
-
     <!-- QUESTION 3 -->
 
-   <section class="question">
+    <section class="question">
 
-        <p>03 / 04</p>
+        <p class="number">03 / 04</p>
 
         <h2>HOW DO YOU FEEL?</h2>
+        <p class="description">A bread that matches your mood.</p>
 
         <div class="choices">
 
@@ -97,96 +102,170 @@
 
     </section>
 
-
     <!-- QUESTION 4 -->
 
-<section class="question">
+    <section class="question">
 
-    <p>04 / 04</p>
+        <p class="number">04 / 04</p>
 
-    <h2>WHAT'S THE WEATHER?</h2>
+        <h2>WHAT'S THE WEATHER?</h2>
+        <p class="description">A finishing touch inspired by the weather.</p>
 
-    <div class="choices">
+        <div class="choices">
 
-        <input type="radio" name="weather" id="sunny">
-        <label for="sunny">SUNNY</label>
+            <input type="radio" name="weather" id="sunny">
+            <label for="sunny">SUNNY</label>
 
-        <input type="radio" name="weather" id="rainy">
-        <label for="rainy">RAINY</label>
+            <input type="radio" name="weather" id="rainy">
+            <label for="rainy">RAINY</label>
 
-        <input type="radio" name="weather" id="snowy">
-        <label for="snowy">SNOWY</label>
+            <input type="radio" name="weather" id="snowy">
+            <label for="snowy">SNOWY</label>
 
-        <input type="radio" name="weather" id="windy">
-        <label for="windy">WINDY</label>
+            <input type="radio" name="weather" id="windy">
+            <label for="windy">WINDY</label>
 
-    </div>
+        </div>
 
-</section>
+    </section>
 
     <!-- RESULT -->
 
     <section class="result">
 
-        <p>YOUR PERSONAL RECIPE</p>
+        <p class="number">YOUR PERSONAL RECIPE</p>
 
         <h2>YOUR SANDWICH</h2>
 
+        <p class="description">Your day, turned into a sandwich.</p>
+
         <div class="sandwich">
 
-    <!-- TOP BREAD -->
-    <p class="whitebread bread">SOFT WHITE BREAD</p>
-    <p class="toast bread">CRISPY TOASTED BREAD</p>
-    <p class="wrap bread">SOFT WRAP</p>
-    <p class="croissant bread">CROISSANT</p>
+            <!-- BREAD -->
 
+            <p class="whitebread bread">
+                SOFT WHITE BREAD<br>
+                <span>Soft and comforting</span>
+            </p>
 
-    <!-- EXTRA -->
-    <p class="avocado extra">AVOCADO</p>
-    <p class="cheese extra">CHEESE</p>
-    <p class="pickles extra">PICKLES</p>
-    <p class="onion extra">CRISPY ONION</p>
+            <p class="toast bread">
+                CRISPY TOASTED BREAD<br>
+                <span>A little extra energy</span>
+            </p>
 
+            <p class="wrap bread">
+                SOFT WRAP<br>
+                <span>Easy and effortless</span>
+            </p>
 
-    <!-- FILLING -->
-    <p class="egg filling">EGG</p>
-    <p class="luncheon filling">LUNCHEON MEAT</p>
-    <p class="beef filling">GRILLED BEEF</p>
-    <p class="vegetable filling">CABBAGE + TOMATO</p>
+            <p class="croissant bread">
+                CROISSANT<br>
+                <span>Flaky and unpredictable</span>
+            </p>
 
+            <!-- EXTRA -->
 
-    <!-- SAUCE -->
-    <p class="honey sauce">HONEY MUSTARD</p>
-    <p class="chili sauce">SWEET CHILI SAUCE</p>
-    <p class="lime sauce">LIME JUICE</p>
-    <p class="bbq sauce">BBQ SAUCE</p>
+            <p class="avocado extra">
+                AVOCADO<br>
+                <span>Fresh and sunny</span>
+            </p>
 
-</div>
+            <p class="cheese extra">
+                CHEESE<br>
+                <span>Comfort for a rainy day</span>
+            </p>
 
-</section>
+            <p class="pickles extra">
+                PICKLES<br>
+                <span>A sharp winter bite</span>
+            </p>
 
-<section class="testing">
+            <p class="onion extra">
+                CRISPY ONION<br>
+                <span>A little extra crunch</span>
+            </p>
 
-    <h2>USER TESTING</h2>
+            <!-- FILLING -->
 
-    <div class="test-results">
+            <p class="egg filling">
+                EGG<br>
+                <span>A fresh start</span>
+            </p>
 
-        <div>
-            <h3>USER 01</h3>
-            <p>AFTERNOON / BEACH / CALM / SUNNY</p>
-            <p>LUNCHEON MEAT / HONEY MUSTARD / SOFT WHITE BREAD / AVOCADO</p>
+            <p class="luncheon filling">
+                LUNCHEON MEAT<br>
+                <span>A quick afternoon bite</span>
+            </p>
+
+            <p class="beef filling">
+                GRILLED BEEF<br>
+                <span>A hearty evening meal</span>
+            </p>
+
+            <p class="vegetable filling">
+                CABBAGE + TOMATO<br>
+                <span>A light late-night bite</span>
+            </p>
+
+            <!-- SAUCE -->
+
+            <p class="honey sauce">
+                HONEY MUSTARD<br>
+                <span>Sweet like a beach day</span>
+            </p>
+
+            <p class="chili sauce">
+                SWEET CHILI SAUCE<br>
+                <span>A little city heat</span>
+            </p>
+
+            <p class="lime sauce">
+                LIME JUICE<br>
+                <span>Fresh like the forest</span>
+            </p>
+
+            <p class="bbq sauce">
+                BBQ SAUCE<br>
+                <span>A familiar smoky flavor</span>
+            </p>
+
         </div>
 
-        <div>
-            <h3>USER 02</h3>
-            <p>SUNSET / HOME / Excited / WINDY</p>
-            <p>GRILLED BEEF / BBQ SAUCE / CRISPY TOASTED BREAD / CRISPY ONION</p>
+    </section>
+
+    <!-- SANDWICH STORIES -->
+
+    <section class="testing">
+
+        <h2>SANDWICH STORIES</h2>
+
+        <p>Different moods. Different sandwiches.</p>
+
+        <div class="test-results">
+
+            <div>
+                <h3>01 / THE SLOW AFTERNOON</h3>
+
+                <p>AFTERNOON / BEACH / CALM / SUNNY</p>
+
+                <p>A soft and refreshing sandwich for a relaxing day at the beach.</p>
+
+                <p>LUNCHEON MEAT / HONEY MUSTARD / SOFT WHITE BREAD / AVOCADO</p>
+            </div>
+
+            <div>
+                <h3>02 / THE BOLD EVENING</h3>
+
+                <p>SUNSET / HOME / EXCITED / WINDY</p>
+
+                <p>A bold and crunchy sandwich for an energetic evening at home.</p>
+
+                <p>GRILLED BEEF / BBQ SAUCE / CRISPY TOASTED BREAD / CRISPY ONION</p>
+            </div>
+
         </div>
 
-    </div>
-
-</section>
-
+    </section>
 
 </body>
 </html>

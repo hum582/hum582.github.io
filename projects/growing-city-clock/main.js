@@ -55,6 +55,9 @@ function updateClock() {
     let minutes = date.getMinutes();
     let seconds = date.getSeconds();
 
+    document.querySelector("#time").textContent =
+    date.toLocaleTimeString();
+
     // One window lights up every 5 seconds
     let lightsOn = Math.floor(seconds / 5);
 
@@ -92,18 +95,21 @@ function updateClock() {
                 }
             }
 
-        } else {
+                } else {
 
             // Future buildings are hidden
             building.style.opacity = "0";
             building.style.height = "0px";
         }
     }
-
-    console.log("Hours:", hours);
-    console.log("Minutes:", minutes);
-    console.log("Seconds:", seconds);
 }
+
+// Run immediately
+updateClock();
+
+// Update every second
+setInterval(updateClock, 1000);
+ 
 
 // Run immediately
 updateClock();

@@ -1,4 +1,3 @@
-
 * {
     box-sizing: border-box;
 }
@@ -6,6 +5,23 @@
 body {
     margin: 0;
     background-color: #f7f3eb;
+}
+
+/* BACK TO HOME */
+
+.back {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 20;
+    font-family: Courier New, Courier, monospace;
+    font-size: 14px;
+    color: #793b2b;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
 }
 
 /* WHOLE PAGE */
@@ -29,7 +45,6 @@ body {
     width: 100%;
     height: auto;
 }
-
 
 /* HOVER ANIMATION */
 
@@ -55,6 +70,34 @@ body {
     }
 }
 
+/* ROTATION SPEED */
+
+.airpods:hover img,
+.wallet:hover img {
+    animation-duration: 0.4s;
+}
+
+.pen:hover img {
+    animation-duration: 0.6s;
+}
+
+.perfume:hover img,
+.lipbalm:hover img {
+    animation-duration: 0.8s;
+}
+
+.eyedrops:hover img,
+.camera:hover img {
+    animation-duration: 1.2s;
+}
+
+.sunglasses:hover img {
+    animation-duration: 1.6s;
+}
+
+.candle:hover img {
+    animation-duration: 2.4s;
+}
 
 /* FREQUENCY TEXT */
 
@@ -66,18 +109,23 @@ body {
     margin: 0;
     padding-left: 10px;
     white-space: nowrap;
-    font-family: Courier New, Courier,monospace;
+    font-family: Courier New, Courier, monospace;
     font-size: 18px;
     font-weight: bold;
     color: #793b2b;
 }
 
-/* SHOW FREQUENCY ON HOVER */
-
 .object:hover .frequency {
     display: block;
 }
 
+.eyedrops .frequency,
+.candle .frequency {
+    left: auto;
+    right: 100%;
+    padding-left: 0;
+    padding-right: 10px;
+}
 
 /* DESKTOP POSITIONS */
 
@@ -135,16 +183,31 @@ body {
     left: 80%;
 }
 
-
-/* MOBILE */
-
-
 /* MOBILE */
 
 @media (max-width: 600px) {
 
     .container {
         min-height: 100svh;
+        min-height: max(100svh, 750px);
+    }
+
+    .back {
+        font-size: 12px;
+    }
+
+    .frequency {
+        display: block;
+        position: static;
+        padding: 8px 0 0;
+        font-size: 11px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .eyedrops .frequency,
+    .candle .frequency {
+        padding: 8px 0 0;
     }
 
     .perfume {
@@ -161,7 +224,7 @@ body {
 
     .sunglasses {
         width: 36%;
-        top: 87%;
+        top: 82%;
         left: 8%;
     }
 
@@ -200,5 +263,4 @@ body {
         top: 70%;
         left: 66%;
     }
-
 }

@@ -87,3 +87,61 @@ h1 {
         height: 35px;
     }
 }
+.back {
+    display: block;
+    margin: 25px 40px 0;
+    font-size: 14px;
+    color: #593626;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    padding-bottom: 5px;
+}
+
+.intro {
+    margin: 0 40px;
+    color: #593626;
+}
+
+#time {
+    position: absolute;
+    top: 50px;
+    right: 40px;
+    font-size: 32px;
+    color: #593626;
+}
+
+@media (max-width: 600px) {
+    .back {
+        margin: 20px 20px 0;
+        font-size: 12px;
+    }
+
+    .intro {
+        margin: 0 20px;
+        font-size: 13px;
+    }
+
+    #time {
+        position: static;
+        margin: 15px 20px;
+        font-size: 26px;
+    }
+
+    .city {
+        height: 60%;
+    }
+
+    .building {
+        flex: 0 0 35px;
+    }
+
+    .window {
+        height: 8px;
+    }
+}

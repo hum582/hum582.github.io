@@ -1,4 +1,6 @@
-/* WHOLE PAGE */
+{
+    box-sizing: border-box;
+}
 
 body {
     margin: 0;
@@ -7,8 +9,6 @@ body {
     font-family: "Courier New", Courier, monospace;
 }
 
-
-/* INTRO */
 
 header {
     min-height: 100vh;
@@ -31,8 +31,16 @@ header p {
     font-size: 16px;
 }
 
+.back {
+    color: darkred;
+    text-decoration: none;
+    margin-bottom: 30px;
+}
 
-/* QUESTIONS */
+.back:hover {
+    text-decoration: underline;
+}
+
 
 .question {
     min-height: 80vh;
@@ -44,8 +52,8 @@ header p {
     justify-content: center;
 }
 
-.question > p {
-    width: 90px;
+.question .number {
+    width: 110px;
     padding: 8px;
     margin-bottom: 30px;
 
@@ -58,9 +66,13 @@ header p {
 .question h2 {
     font-size: 40px;
     margin-top: 0;
-    margin-bottom: 40px;
+    margin-bottom: 10px;
 }
 
+.description {
+    margin-top: 0;
+    margin-bottom: 30px;
+}
 
 /* ANSWERS */
 
@@ -96,9 +108,6 @@ input[type="radio"]:checked + label {
     border-color: darkred;
 }
 
-
-/* RESULT */
-
 .result {
     min-height: 100vh;
     margin-left: 8%;
@@ -109,8 +118,9 @@ input[type="radio"]:checked + label {
     justify-content: center;
 }
 
-.result > p {
-    width: 200px;
+.result .number {
+    width: 230px;
+    max-width: 100%;
     padding: 8px;
 
     border: 2px solid indianred;
@@ -124,8 +134,6 @@ input[type="radio"]:checked + label {
     margin-bottom: 20px;
 }
 
-
-/* SANDWICH */
 
 .sandwich {
     width: 70%;
@@ -147,11 +155,13 @@ input[type="radio"]:checked + label {
     margin: 4px 0;
 
     text-align: center;
-    box-sizing: border-box;
 }
 
+.sandwich span {
+    font-size: 13px;
+    font-weight: normal;
+}
 
-/* SHOW INGREDIENTS */
 
 body:has(#sunrise:checked) .egg {
     display: block;
@@ -169,7 +179,6 @@ body:has(#midnight:checked) .vegetable {
     display: block;
 }
 
-
 body:has(#beach:checked) .honey {
     display: block;
 }
@@ -185,7 +194,6 @@ body:has(#forest:checked) .lime {
 body:has(#home:checked) .bbq {
     display: block;
 }
-
 
 body:has(#calm:checked) .whitebread {
     display: block;
@@ -203,7 +211,6 @@ body:has(#chaotic:checked) .croissant {
     display: block;
 }
 
-
 body:has(#sunny:checked) .avocado {
     display: block;
 }
@@ -219,7 +226,6 @@ body:has(#snowy:checked) .pickles {
 body:has(#windy:checked) .onion {
     display: block;
 }
-
 
 /* SANDWICH STYLE */
 
@@ -258,8 +264,7 @@ body:has(#windy:checked) .onion {
     font-size: 14px;
 }
 
-
-/* USER TESTING */
+/* SANDWICH STORIES */
 
 .testing {
     margin: 100px 8%;
@@ -279,4 +284,63 @@ body:has(#windy:checked) .onion {
     padding: 25px;
 
     border: 2px solid indianred;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    .question h2 {
+        font-size: 28px;
+    }
+
+    .question {
+        min-height: 80vh;
+        padding: 30px 0;
+    }
+
+    .choices {
+        gap: 10px;
+    }
+
+    .choices label {
+        width: 100%;
+        text-align: center;
+        padding: 14px;
+    }
+
+    .result h2 {
+        font-size: 36px;
+    }
+
+    .sandwich {
+        width: 100%;
+        padding: 0;
+        margin: 20px auto;
+    }
+
+    .sandwich p {
+        width: 100%;
+    }
+
+    .testing {
+        margin: 60px 8%;
+    }
+
+    .testing h2 {
+        font-size: 28px;
+    }
+
+    .test-results {
+        flex-direction: column;
+    }
+
+    .test-results div {
+        width: 100%;
+        padding: 20px;
+    }
 }

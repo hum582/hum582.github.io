@@ -11,7 +11,6 @@ body {
     color: black;
 }
 
-/* Main page layout */
 
 .page {
     display: grid;
@@ -21,7 +20,6 @@ body {
     align-items: start;
 }
 
-/* Sidebar */
 
 .sidebar {
     display: flex;
@@ -75,7 +73,6 @@ body {
     color: gray;
 }
 
-/* Main font grid */
 
 .font-grid {
     display: grid;
@@ -86,7 +83,6 @@ body {
     align-items: start;
 }
 
-/* Independent columns */
 
 .font-column {
     display: flex;
@@ -95,7 +91,6 @@ body {
     min-width: 0;
 }
 
-/* Font cards */
 
 .font-card {
     width: 100%;
@@ -125,8 +120,6 @@ body {
     letter-spacing: 0.5px;
 }
 
-/* Font 1 - Large typography */
-
 .font-one {
     font-size: 45px;
 }
@@ -137,7 +130,6 @@ body {
     }
 }
 
-/* Font 2 - Short and bold */
 
 .font-two {
     min-height: 110px;
@@ -146,7 +138,6 @@ body {
     letter-spacing: -3px;
 }
 
-/* Font 3 - Large ampersand */
 
 .font-three {
     min-height: 420px;
@@ -155,7 +146,6 @@ body {
     line-height: 1;
 }
 
-/* Font 4 - Wide letter spacing */
 
 .font-four {
     min-height: 110px;
@@ -163,8 +153,6 @@ body {
     letter-spacing: 4px;
     line-height: 1.8;
 }
-
-/* Font 5 - Serif typography */
 
 .font-five {
     min-height: 340px;
@@ -218,7 +206,6 @@ body {
     animation: ampersandSpin 8s linear infinite;
 }
 
-/* MEKSIKO Animation */
 
 @keyframes meksikoMove {
     0% {
@@ -232,4 +219,62 @@ body {
 
 .font-two p {
     animation: meksikoMove 2s ease-in-out infinite alternate;
+}
+
+.back {
+    font-size: 12px;
+    color: black;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+    .page {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        gap: 20px;
+    }
+
+    .menu,
+    .info {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .font-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    .font-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .font-one {
+        font-size: 40px;
+    }
+
+    .font-two,
+    .font-five,
+    .font-six {
+        font-size: 40px;
+    }
+
+    .font-three {
+        font-size: 200px;
+    }
+
+    .font-four {
+        font-size: 23px;
+    }
 }

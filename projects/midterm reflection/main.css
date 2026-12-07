@@ -36,3 +36,16 @@ p {
   font-size: 17px;
   line-height: 1.8;
 }
+
+.back {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: inherit;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
